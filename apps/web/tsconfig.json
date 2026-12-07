@@ -1,0 +1,9 @@
+{
+  "extends": "@repo/tsconfig/react-vite.json",
+  "include": ["**/*.ts", "**/*.tsx"],
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}

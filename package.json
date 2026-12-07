@@ -1,0 +1,40 @@
+{
+  "name": "quick_setup_for_web",
+  "private": true,
+  "scripts": {
+    "bench:tiny": "turbo run bench:tiny",
+    "build": "turbo run build",
+    "check": "biome check .",
+    "check-types": "turbo run check-types",
+    "check:fix": "biome check . --write",
+    "deps:fix": "pnpm syncpack fix",
+    "deps:format": "pnpm syncpack format",
+    "deps:lint": "pnpm syncpack lint",
+    "dev": "turbo run dev",
+    "format": "biome format --write .",
+    "lint": "biome lint .",
+    "migrate": "turbo run migrate",
+    "prepare": "husky",
+    "preview": "turbo run preview",
+    "prod": "docker compose up -d",
+    "prod:build": "docker compose up -d --build",
+    "seed": "turbo run seed",
+    "seed:force": "turbo run seed:force",
+    "sync": "pnpm syncpack fix --dependency-types prod,dev,peer && pnpm syncpack format",
+    "sync:check": "pnpm syncpack lint --dependency-types prod,dev,peer",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.14",
+    "@repo/biome-config": "workspace:*",
+    "husky": "^9.1.7",
+    "syncpack": "^15.3.3",
+    "turbo": "^2.11.2",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=24",
+    "pnpm": ">=12.3.4"
+  },
+  "packageManager": "pnpm@12.5.1"
+}

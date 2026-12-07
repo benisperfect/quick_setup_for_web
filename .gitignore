@@ -1,0 +1,33 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+.output
+.nitro
+.tanstack
+.turbo
+.cache
+coverage
+
+# Logs
+*.log
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Local environment files
+.env*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json

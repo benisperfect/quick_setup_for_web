@@ -1,0 +1,34 @@
+# Dependencies
+node_modules
+.pnpm-store
+.pnpm
+
+# Build outputs & caches
+dist
+.output
+.nitro
+.tanstack
+.turbo
+coverage
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Git
+.git
+.gitignore
+
+# IDE
+.vscode
+.idea
+
+# Logs & TypeScript build info
+*.log
+*.tsbuildinfo
+
+# OS & docs
+.DS_Store
+Thumbs.db
+README.md
