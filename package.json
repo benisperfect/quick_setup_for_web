@@ -26,7 +26,6 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.14",
-    "@repo/biome-config": "workspace:*",
     "husky": "^9.1.7",
     "syncpack": "^15.3.3",
     "turbo": "^2.11.2",
